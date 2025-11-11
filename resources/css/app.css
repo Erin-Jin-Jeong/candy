@@ -1,0 +1,8 @@
+/* resources/css/app.css */
+
+@import 'bootstrap/dist/css/bootstrap.min.css';
+
+/* Thêm style riêng cho kẹo ở đây */
+body {
+    background-color: #ffe0f0; /* Màu nền nhẹ nhàng, tươi sáng */
+}
